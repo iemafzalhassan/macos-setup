@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Node & Python
+node_modules/
+.env
+.venv/
+
+# Editors
+.idea/
+.vscode/
+
+# Logs
+*.log
+
